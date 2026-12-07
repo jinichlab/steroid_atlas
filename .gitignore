@@ -70,3 +70,4 @@ data/*.pre_*_backup
 # file in git so the atlas is self-contained; everything else is regenerable.
 data/embeddings/*
 !data/embeddings/prott5_atlas.h5
+!data/embeddings/README.md
