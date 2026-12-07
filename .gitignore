@@ -65,5 +65,8 @@ analysis/**/*_cache.json
 analysis/results/natsyn_umap.joblib
 analysis/historical/results/tmp_cdhit/
 data/*.pre_*_backup
-# ProtT5 vectors (~160 MB, used by analysis/scripts/19_highdim_kmeans.py) — fetch separately
-data/embeddings/
+# ProtT5 vectors — the full pre-curation 162 MB H5 is not tracked, but the
+# slim deployed-atlas subset (85 MB, 14,087 proteins) is. Keep the deploy
+# file in git so the atlas is self-contained; everything else is regenerable.
+data/embeddings/*
+!data/embeddings/prott5_atlas.h5
